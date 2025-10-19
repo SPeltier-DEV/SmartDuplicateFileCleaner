@@ -1,0 +1,43 @@
+# -----------------------------
+# Smart Duplicate File Cleaner
+# .gitignore - Susan Peltier (L.I.E. Systems)
+# -----------------------------
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts (PyInstaller)
+build/
+dist/
+*.spec
+
+# Temporary & local files
+smart_deletion_report.txt
+*.log
+*.tmp
+
+# Optional image/icon assets (uncomment to ignore)
+# cleaner.png
+# lie_icon.ico
+# *.ico
+
+# System / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# Backup files
+*~
+*.bak
+
+# Virtual environments (if created later)
+venv/
+.venv/
